@@ -4,4 +4,3 @@
 
 [Rule]
 DOMAIN-SUFFIX,ahlson.uk,DIRECT
-DOMAIN-SUFFIX,music.163.com,PROXY
