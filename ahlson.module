@@ -1,0 +1,8 @@
+#!name=ahlson-rules
+#!desc=老大的小火箭规则：自家域名直连，网易云音乐走代理
+#!author=ahlson
+
+[Rule]
+DOMAIN-SUFFIX,ahlson.uk,DIRECT
+DOMAIN-SUFFIX,music.163.com,PROXY
+FINAL,DIRECT
